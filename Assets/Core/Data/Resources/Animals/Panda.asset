@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Panda
   m_EditorClassIdentifier: Assembly-CSharp::AnimalData
   <Stats>k__BackingField:
-    name: 
-    speed: 0
-  <AnimalVisuals>k__BackingField: {fileID: 0}
+    name: Panda
+    speed: 3
+  <AnimalVisuals>k__BackingField: {fileID: 2524594241482700891, guid: 7e8cca2a670538c41bd095161dfd92f1, type: 3}
